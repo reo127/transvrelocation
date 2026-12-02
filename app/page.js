@@ -30,7 +30,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 export default function HomePage() {
   return (
     <>
-      {/* 1. HERO + ABOVE-THE-FOLD LEAD CAPTURE */}
+      {/* 1. HERO + ABOVE-THE-FOLD LEAD CAPTURE  */}
       <section className="relative overflow-hidden bg-[#0d1117] text-white">
         <div className="absolute inset-0">
           <Image
